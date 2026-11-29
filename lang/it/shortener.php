@@ -25,6 +25,7 @@ return [
     'login' => 'Accedi',
     'manage_links' => 'Gestisci i tuoi link brevi',
     'dashboard_link' => 'Vai alla dashboard',
+    'preview_link' => 'Anteprima',
     'copy' => 'Copia',
     'copied' => 'Copiato!',
     'copy_error' => 'Errore durante la copia',

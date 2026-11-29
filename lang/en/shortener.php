@@ -25,6 +25,7 @@ return [
     'login' => 'Sign in',
     'manage_links' => 'Manage your short links',
     'dashboard_link' => 'Go to dashboard',
+    'preview_link' => 'Preview',
     'copy' => 'Copy',
     'copied' => 'Copied!',
     'copy_error' => 'Failed to copy',
