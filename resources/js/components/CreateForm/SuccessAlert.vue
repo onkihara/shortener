@@ -23,6 +23,13 @@
         QR-Code
       </button>
       <a 
+        :href="previewRoute"
+        target="_blank"
+        class="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition text-sm font-semibold"
+      >
+        {{ $t('preview_link') }}
+      </a>
+      <a 
         v-if="showDashboardLink"
         :href="dashboardRoute"
         class="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition text-sm font-semibold"
@@ -61,6 +68,10 @@ defineProps({
   dashboardRoute : {
     type: String,
     default: 'dashboard'
+  },
+  previewRoute : {
+    type: String,
+    default: '#'
   },
   csrfToken: {
     type: String,

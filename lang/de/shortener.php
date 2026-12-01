@@ -25,6 +25,7 @@ return [
     'login' => 'Anmelden',
     'manage_links' => 'Verwalte deine Shortlinks',
     'dashboard_link' => 'Zum Dashboard',
+    'preview_link' => 'Vorschau',
     'copy' => 'Kopieren',
     'copied' => 'Kopiert!',
     'copy_error' => 'Fehler beim Kopieren',
